@@ -1,0 +1,9 @@
+LEONIDA LIFE — versão 1
+1. Crie um repositório público no GitHub (ex.: leonida-life).
+2. Envie todos os arquivos desta pasta para a raiz do repositório.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Abra o endereço HTTPS fornecido pelo GitHub Pages no Chrome do Android.
+5. Menu > Instalar aplicativo ou Adicionar à tela inicial.
+Dados locais: exporte backups regularmente. Limpar dados do navegador pode apagar o progresso. Não há sincronização entre dispositivos. O checklist é manual, sem catálogo verificado de missões. Notificações são externas ao app.
+
+Versão 1.1: substitua os arquivos no mesmo endereço para manter os dados. Exporte backup antes. Atividades recorrentes são sugestões; confirme disponibilidade no jogo.
